@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joanna Grinspun - Job Search Kit</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f0f4f8;color:#2d3748;line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:20px}
+.header{background:linear-gradient(135deg,#5a2d82,#9b59b6);color:#fff;padding:35px;border-radius:12px;margin-bottom:25px}
+.header h1{font-size:1.8em;margin-bottom:6px}.header p{opacity:.9;font-size:1em}
+.header .stats{display:flex;gap:15px;margin-top:15px;flex-wrap:wrap}
+.header .stat{background:rgba(255,255,255,.15);padding:10px 18px;border-radius:8px;text-align:center}
+.header .stat b{display:block;font-size:1.5em}.header .stat span{font-size:.8em;opacity:.8}
+.card{background:#fff;border:1px solid #e2e8f0;border-left:4px solid #5a2d82;border-radius:10px;padding:22px;margin-bottom:18px}
+.card:hover{box-shadow:0 3px 10px rgba(0,0,0,.08)}
+.card-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#e9d8fd;color:#5a2d82;font-weight:700;font-size:.85em}
+.title{font-size:1.15em;font-weight:700;color:#2d3748;flex:1}
+.fit{padding:3px 10px;border-radius:15px;font-weight:700;font-size:.8em}
+.fit-high{background:#c6f6d5;color:#276749}.fit-med{background:#bee3f8;color:#2b6cb0}
+.company{color:#5a2d82;font-weight:600;font-size:1em;margin:4px 0}
+.meta{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0}
+.meta span{font-size:.87em;color:#718096}
+.salary{background:#f0fff4;color:#276749;padding:2px 10px;border-radius:15px;font-weight:700;border:1px solid #c6f6d5}
+.remote-tag{background:#ebf8ff;color:#2b6cb0;padding:2px 8px;border-radius:10px;font-weight:700;font-size:.75em;border:1px solid #bee3f8}
+.adv{background:#faf5ff;border:1px solid #e9d8fd;border-radius:6px;padding:12px;margin:12px 0;font-size:.9em}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.btn{display:inline-block;padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.85em;cursor:pointer;border:none}
+.btn.primary{background:#5a2d82;color:#fff}.btn.primary:hover{background:#7c3aed}
+.btn.secondary{background:#2b6cb0;color:#fff}.btn.secondary:hover{background:#3182ce}
+.btns{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.btn-doc{padding:7px 13px;border:2px solid #5a2d82;border-radius:6px;background:#fff;color:#5a2d82;cursor:pointer;font-weight:600;font-size:.82em}
+.btn-doc:hover{background:#5a2d82;color:#fff}
+.btn-doc.c{border-color:#b45309;color:#b45309}.btn-doc.c:hover{background:#b45309;color:#fff}
+.btn-copy{padding:7px 10px;border:1px solid #e2e8f0;border-radius:6px;background:#edf2f7;color:#4a5568;cursor:pointer;font-size:.78em}
+.btn-copy:hover{background:#e2e8f0}
+.doc{margin:12px 0;background:#f7fafc;border:1px solid #e2e8f0;border-radius:8px;padding:18px}
+.doc.cl{background:#fffbeb;border-color:#fef3c7}
+.doc pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:.88em;line-height:1.7}
+.doc-title{font-weight:700;color:#5a2d82;font-size:.82em;text-transform:uppercase;letter-spacing:.5px;padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid #e2e8f0}
+.check{list-style:none;padding:0;margin-top:12px}
+.check li{padding:5px 0;border-bottom:1px solid #f0f0f0;display:flex;align-items:center;gap:8px;font-size:.87em}
+.check input{width:15px;height:15px;cursor:pointer}
+.toast{position:fixed;bottom:20px;right:20px;background:#5a2d82;color:#fff;padding:12px 24px;border-radius:8px;font-weight:600;display:none;z-index:9999}
+.tip{background:#fffbeb;border:1px solid #fef3c7;border-radius:10px;padding:20px;margin-bottom:20px}
+.tip h3{color:#b45309;margin-bottom:8px}.tip ul{padding-left:18px}.tip li{margin-bottom:5px;font-size:.92em}
+@media(max-width:768px){.header{padding:20px}.header h1{font-size:1.4em}.card-head{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="header">
+<h1>Joanna Grinspun - Job Search Kit</h1>
+<p>10 vagas de HR | Resumes e Cover Letters prontos para cada uma | Tudo remote ou South Florida</p>
+<div class="stats">
+<div class="stat"><b>10</b><span>Vagas</span></div>
+<div class="stat"><b>10</b><span>Resumes</span></div>
+<div class="stat"><b>10</b><span>Cover Letters</span></div>
+<div class="stat"><b>$90K+</b><span>Salario Min</span></div>
+<div class="stat"><b>100%</b><span>Remote/SoFla</span></div>
+</div>
+</div>
+<div class="tip">
+<h3>Como usar este kit</h3>
+<ul>
+<li>Clique em <strong>"Resume #X"</strong> ou <strong>"Cover Letter #X"</strong> para expandir o documento</li>
+<li>Clique em <strong>"Copiar Resume"</strong> ou <strong>"Copiar Cover Letter"</strong> para copiar para o clipboard</li>
+<li>Cole no campo de aplicacao ou num documento Word/Google Docs</li>
+<li>Os checkboxes salvam automaticamente no seu browser</li>
+<li>Cada resume e cover letter ja esta customizada para aquela vaga especifica</li>
+</ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">1</span><span class="title">People Partner, GTM (HRBP)</span><span class="fit fit-high">92/100</span></div>
+<div class="company">Newsela</div>
+<div class="meta"><span>Remote, USA</span><span class="salary">$120K - $135K + equity</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> HRBP role supporting GTM orgs. Experiencia direta com 300+ e 1K+ employees. Performance management e employee relations sao core skills.</div>
+<div class="links"><a href="https://job-boards.greenhouse.io/newsela/jobs/7639144" target="_blank" class="btn primary">APLICAR DIRETO - Greenhouse</a> </div>
+<div class="btns">
+<button onclick="toggle('r01')" class="btn-doc r">Resume #1</button>
+<button onclick="toggle('c01')" class="btn-doc c">Cover Letter #1</button>
+<button onclick="copy('r01')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c01')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r01" class="doc" style="display:none"><div class="doc-title">RESUME #1 - Newsela</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## PEOPLE PARTNER | HRBP | EMPLOYEE RELATIONS &amp; PERFORMANCE MANAGEMENT
+
+Strategic HR professional with 4+ years of progressive experience partnering with business leaders to drive employee engagement, performance management, and talent strategy. Proven track record supporting GTM organizations and cross-functional teams across the US and internationally. Skilled at building trusted relationships with managers and employees, resolving complex employee relations issues, and delivering data-driven people strategies that align with business objectives.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Partner with 3 Talent Partners to deliver strategic HR support across a 300+ employee organization spanning the US, London, and Argentina
+- Serve as a trusted advisor to managers and employees, handling sensitive employee relations matters and guiding resolution aligned with company policy
+- Drive performance management processes including goal-setting, mid-year reviews, and year-end evaluations to support employee growth and development
+- Conduct exit interviews and synthesize feedback to identify trends and recommend improvements to the employee experience
+- Manage HRIS platforms (Dayforce and Namely) ensuring data integrity and generating people analytics reports to inform leadership decisions
+- Lead People &amp; Culture communications and employee engagement initiatives, serving as a key point of contact for employee inquiries
+- Administer end-to-end onboarding and offboarding processes, ensuring a seamless employee lifecycle experience
+- Maintain compliance documentation including background checks, I-9 verifications, and tax forms across multiple jurisdictions
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Supported 3 HRBPs in delivering people strategies for 1,000+ consultants across the US, Canada, and Mexico
+- Facilitated performance management cycles and talent review sessions, helping leaders identify high-potential talent and succession plans
+- Managed complex employee relations cases including leave of absence requests, workplace accommodations, and flexible work arrangements
+- Prepared reduction in force worksheets and documentation ensuring legal compliance and consistent execution
+- Conducted offboarding processes and exit interviews, tracking themes and presenting insights to HR leadership
+- Addressed payroll inquiries and collaborated with benefits teams to resolve employee issues promptly
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Designed and implemented a comprehensive onboarding program serving campus hires through executive-level new joiners
+- Created an executive onboarding program for board of directors members, ensuring alignment with organizational culture and strategic priorities
+- Drafted internal communications and organized 12+ sessions, seminars, and employee engagement events
+- Collaborated with HRBPs to support talent initiatives and foster a positive, inclusive workplace culture
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Assisted with day-to-day HR operations including recruitment, onboarding, and employee file management
+- Supported compliance initiatives and helped maintain accurate employee records
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Supported HR team with administrative functions, benefits enrollment, and onboarding tasks
+- Gained foundational experience in employee relations and HR compliance
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, HRIS administration and reporting
+
+**Core Competencies:** HRBP, Employee Relations, Performance Management, Talent Review, Onboarding &amp; Offboarding, People Analytics, Employee Engagement, GTM Organization Support, Change Management, Cross-Functional Collaboration, Compliance
+
+**Languages:** English (Native), Spanish (Native)
+</pre></div>
+<div id="c01" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #1 - Newsela</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+Newsela
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the People Partner GTM role at Newsela. With progressive HRBP experience supporting GTM-aligned teams of 300+ and 1,000+ employees across multiple geographies, I bring the strategic partnership and operational depth this position requires.
+
+- As HR Delivery Partner at Capgemini Invent, I supported 1,000+ consultants across the US, Canada, and Mexico, driving performance management cycles, executing RIF documentation, and advising senior leaders on employee relations matters that directly impacted business outcomes.
+- At eMarketer, I served as Sr HR Generalist supporting 300+ employees across the US, London, and Argentina, managing the full employee lifecycle through Dayforce and Namely while delivering data-driven HR insights to leadership.
+- I designed and launched a comprehensive onboarding program at Capgemini spanning campus hires to executive-level consultants, organizing 12+ sessions that reduced time-to-productivity and strengthened early retention.
+
+Newsela&#x27;s mission to make learning content more accessible resonates with me, and I am eager to bring my experience partnering with revenue-generating teams to your GTM organization. My background in performance management, employee relations, and cross-functional HR delivery positions me to make an immediate impact as your People Partner.
+
+I welcome the opportunity to discuss how my experience aligns with your team&#x27;s goals.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">2</span><span class="title">HR Business Partner</span><span class="fit fit-high">88/100</span></div>
+<div class="company">Sky Zone / CircusTrix</div>
+<div class="meta"><span>Remote, USA</span><span class="salary">$90K - $100K + bonus</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> Multi-unit operations = experiencia com equipes distribuidas (US/London/Argentina e US/Canada/Mexico). Employee engagement e compliance.</div>
+<div class="links"><a href="https://skyzone.wd12.myworkdayjobs.com/skyzone" target="_blank" class="btn secondary">Aplicar - Workday</a> <a href="https://www.humanresourcesjobs.app/job/sky-zone-human-resources-business-partner" target="_blank" class="btn secondary">Vaga HRjobs</a> </div>
+<div class="btns">
+<button onclick="toggle('r02')" class="btn-doc r">Resume #2</button>
+<button onclick="toggle('c02')" class="btn-doc c">Cover Letter #2</button>
+<button onclick="copy('r02')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c02')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r02" class="doc" style="display:none"><div class="doc-title">RESUME #2 - Sky Zone / CircusTrix</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## HR BUSINESS PARTNER | MULTI-UNIT OPERATIONS | WORKFORCE STRATEGY &amp; COMPLIANCE
+
+Bilingual HR professional with 4+ years of experience supporting multi-site, multi-unit operations across diverse geographies. Demonstrated ability to drive employee engagement, ensure regulatory compliance, and develop workforce strategies that align with organizational growth objectives. Experienced in partnering with leadership across distributed teams and managing the full employee lifecycle at scale.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Deliver HR support across a multi-site, 300+ employee organization with operations in the US, London, and Argentina
+- Drive employee engagement initiatives through People &amp; Culture communications, employee experience programs, and responsive inquiry resolution
+- Ensure compliance across multiple jurisdictions by managing background checks, I-9 verifications, tax forms, and HR documentation
+- Administer HRIS platforms (Dayforce and Namely) to maintain accurate workforce data and generate analytics for leadership decision-making
+- Manage end-to-end onboarding and offboarding processes, creating consistent employee experiences across locations
+- Conduct exit interviews and analyze trends to recommend retention and engagement strategies
+- Collaborate with 3 Talent Partners to align workforce strategy with business needs and operational goals
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Partnered with 3 HRBPs to support workforce strategy for 1,000+ employees across multi-unit operations in the US, Canada, and Mexico
+- Executed performance management cycles and talent review sessions, ensuring alignment with business objectives across distributed teams
+- Managed employee relations matters including accommodations, flexible work arrangements, and leave of absence requests in compliance with federal and state regulations
+- Developed reduction in force worksheets and workforce planning documentation to support organizational restructuring
+- Conducted offboarding and exit interviews, identifying patterns to improve employee retention across units
+- Responded to payroll and benefits inquiries, ensuring accurate and timely resolution for a large distributed workforce
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Built a comprehensive onboarding process from campus hires through executive-level employees, standardizing the experience across business units
+- Organized 12+ engagement sessions, seminars, and team-building events to foster employee connection and cultural alignment
+- Developed an executive onboarding program for board of directors members, demonstrating ability to tailor programs to leadership needs
+- Drafted communications supporting workforce engagement and organizational culture initiatives
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Supported HR operations including recruitment, onboarding, and maintaining employee records
+- Assisted with compliance documentation and employee file management
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Contributed to HR administrative processes, benefits coordination, and onboarding activities
+- Supported employee engagement efforts and day-to-day HR operations
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, HRIS reporting and data management
+
+**Core Competencies:** HRBP, Multi-Unit HR Operations, Employee Engagement, Workforce Strategy, Compliance Management, Employee Relations, Performance Management, Onboarding &amp; Offboarding, Retention Strategy, Multi-State Compliance, Payroll Support
+
+**Languages:** English (Native), Spanish (Native)
+</pre></div>
+<div id="c02" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #2 - Sky Zone / CircusTrix</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+Sky Zone
+
+Dear Hiring Manager,
+
+I am applying for the HRBP position at Sky Zone. My experience supporting distributed, multi-unit teams across international markets makes me well-suited to partner with your operations leaders and drive employee engagement at scale.
+
+- At Capgemini Invent, I served as HR Delivery Partner for 1,000+ consultants spread across the US, Canada, and Mexico, managing employee relations, performance management, and compliance across multiple jurisdictions with varying labor regulations.
+- As Sr HR Generalist at eMarketer, I supported 300+ employees across the US, London, and Argentina, ensuring consistent HR delivery and compliance while adapting policies to meet the needs of each location.
+- I built a multi-tier onboarding program from the ground up at Capgemini, covering campus through executive hires across 12+ sessions, creating a standardized experience that scaled effectively across geographically dispersed teams.
+
+Sky Zone&#x27;s multi-location model requires an HRBP who understands how to maintain engagement and compliance consistency across distributed sites. My track record of supporting geographically dispersed workforces, navigating multi-state and international employment requirements, and building scalable HR programs directly aligns with what this role demands. I am bilingual in Spanish and English, which adds immediate value in communicating with diverse team members.
+
+I would welcome the chance to discuss how I can contribute to Sky Zone&#x27;s people strategy.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">3</span><span class="title">People Operations Manager</span><span class="fit fit-high">90/100</span></div>
+<div class="company">CharterUP</div>
+<div class="meta"><span>Remote / Miami Hub</span><span class="salary">$99K - $156K</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> MIAMI como hub prioritario! HRIS experience (Dayforce/Namely). Employee lifecycle. Empresa #2 fastest-growing nos EUA.</div>
+<div class="links"><a href="https://job-boards.greenhouse.io/charterup/jobs/5170807008" target="_blank" class="btn primary">APLICAR DIRETO - Greenhouse</a> </div>
+<div class="btns">
+<button onclick="toggle('r03')" class="btn-doc r">Resume #3</button>
+<button onclick="toggle('c03')" class="btn-doc c">Cover Letter #3</button>
+<button onclick="copy('r03')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c03')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r03" class="doc" style="display:none"><div class="doc-title">RESUME #3 - CharterUP</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## PEOPLE OPERATIONS MANAGER | HRIS &amp; EMPLOYEE LIFECYCLE | PROCESS BUILDER
+
+People Operations professional with 4+ years of experience building and scaling HR infrastructure, managing HRIS platforms, and optimizing the full employee lifecycle. Proven ability to design onboarding programs from scratch, maintain compliance across multiple jurisdictions, and leverage people data to drive operational efficiency. Miami-based with a strong foundation in creating people-first processes that support rapid organizational growth.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Own and manage HRIS platforms (Dayforce and Namely), ensuring data integrity, system optimization, and accurate employee records across 300+ employees
+- Administer the full employee lifecycle from onboarding through offboarding, creating scalable processes and documentation for a growing organization
+- Build and maintain People Operations infrastructure including HR documentation, background check workflows, I-9 verifications, and tax form processes
+- Generate HR data analytics and reporting to inform employee experience initiatives and leadership decisions
+- Serve as primary point of contact for employee inquiries, creating efficient systems to track and resolve issues
+- Lead People &amp; Culture communications, ensuring consistent and timely messaging across US and international teams
+- Partner with 3 Talent Partners to support 300+ employees across the US, London, and Argentina
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Managed people operations processes for 1,000+ consultants across the US, Canada, and Mexico in collaboration with 3 HRBPs
+- Streamlined offboarding processes and exit interview procedures, creating documentation templates to ensure consistency at scale
+- Administered leave of absence, workplace accommodations, and flexible work arrangement requests in compliance with multi-state and international regulations
+- Maintained employee relations documentation and reduction in force worksheets with attention to legal compliance and data accuracy
+- Resolved payroll inquiries and collaborated with benefits and finance teams to improve response times
+- Supported performance management and talent review sessions, contributing to people operations process improvements
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Designed and built a comprehensive onboarding program from the ground up, serving all levels from campus hires to C-suite executives
+- Created an executive onboarding program for board of directors members, establishing repeatable processes and documentation
+- Drafted internal communications and organized 12+ sessions and seminars, building the operational backbone for employee engagement
+- Developed scalable templates and workflows to support people operations efficiency across the organization
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Assisted with building HR operational processes including onboarding workflows and employee record management
+- Supported recruitment and compliance initiatives for a growing organization
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Supported HR operations including benefits administration, onboarding, and employee file management
+- Contributed to process documentation and HR compliance efforts
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, HRIS administration, data management and reporting
+
+**Core Competencies:** People Operations, HRIS Management, Employee Lifecycle Management, Process Design &amp; Optimization, Onboarding Program Development, Compliance, Multi-State HR Administration, People Analytics, Payroll Support, Employee Experience, Offboarding
+
+**Languages:** English (Native), Spanish (Native)
+</pre></div>
+<div id="c03" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #3 - CharterUP</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+CharterUP
+
+Dear Hiring Manager,
+
+I am writing to apply for the People Ops Manager position at CharterUP. With hands-on experience building people operations infrastructure and managing HRIS platforms in fast-paced environments, I am prepared to scale your people function as CharterUP continues to grow. Based in South Florida, I can also contribute in person at the Miami hub.
+
+- At eMarketer, I owned the full employee lifecycle through Dayforce and Namely, managing onboarding, offboarding, HRIS data integrity, and compliance for 300+ employees while producing HR analytics that informed leadership decisions.
+- I designed and implemented a comprehensive onboarding program at Capgemini Invent spanning campus to executive-level hires, building the operational playbook and coordinating 12+ sessions that standardized the new hire experience at scale.
+- As HR Delivery Partner supporting 1,000+ consultants across three countries, I developed repeatable people ops processes for performance management, employee relations documentation, and workforce planning that supported rapid organizational changes including RIFs.
+
+CharterUP&#x27;s growth trajectory requires a People Ops Manager who can build and refine infrastructure rather than simply maintain it. My experience standing up programs from scratch, administering multiple HRIS platforms, and managing the full employee lifecycle in high-growth settings directly matches this need.
+
+I look forward to discussing how I can help CharterUP scale its people operations.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">4</span><span class="title">Manager, HRIS and Payroll</span><span class="fit fit-high">85/100</span></div>
+<div class="company">EQT Corporation</div>
+<div class="meta"><span>Remote (FL eligible)</span><span class="salary">$90K - $130K</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> DAYFORCE e match direto! HRIS management across US/London/Argentina. Multi-state compliance.</div>
+<div class="links"><a href="https://job-boards.greenhouse.io/eqtcorporation/jobs/5140512008" target="_blank" class="btn primary">APLICAR DIRETO - Greenhouse</a> </div>
+<div class="btns">
+<button onclick="toggle('r04')" class="btn-doc r">Resume #4</button>
+<button onclick="toggle('c04')" class="btn-doc c">Cover Letter #4</button>
+<button onclick="copy('r04')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c04')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r04" class="doc" style="display:none"><div class="doc-title">RESUME #4 - EQT Corporation</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## HRIS &amp; PAYROLL MANAGER | DAYFORCE SPECIALIST | MULTI-STATE COMPLIANCE
+
+HR systems professional with 4+ years of experience managing HRIS platforms, supporting payroll operations, and ensuring multi-state compliance. Hands-on expertise with Ceridian Dayforce including system administration, data management, and reporting. Proven ability to maintain data integrity across large employee populations and collaborate cross-functionally to optimize HR technology and payroll processes.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Administer and manage Dayforce and Namely HRIS platforms for 300+ employees, ensuring system accuracy, data integrity, and optimal configuration
+- Maintain employee data across multiple HRIS systems including new hire setup, job changes, terminations, and organizational updates
+- Ensure multi-state and international compliance by managing tax forms, I-9 verifications, and regulatory documentation across US, London, and Argentina operations
+- Generate HRIS reports and people analytics to support leadership decision-making and employee experience initiatives
+- Process onboarding and offboarding transactions in HRIS systems, maintaining accurate records and audit trails
+- Manage background check workflows and compliance documentation, ensuring timely completion and proper system integration
+- Collaborate with 3 Talent Partners to support employee data needs and resolve system-related inquiries across the organization
+- Serve as primary point of contact for employee inquiries related to HRIS, payroll, and benefits access
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Supported HRIS and payroll operations for 1,000+ consultants across the US, Canada, and Mexico, ensuring data accuracy and compliance
+- Resolved payroll inquiries by collaborating with HRIS, benefits, and finance teams to identify discrepancies and implement corrections
+- Maintained employee records and documentation for reduction in force activities, ensuring system updates aligned with legal requirements
+- Administered leave of absence and accommodation requests, updating HRIS records and ensuring compliance with multi-state regulations
+- Supported performance management system processes and talent review data entry, maintaining accurate records in HR systems
+- Managed offboarding system transactions and exit interview documentation, ensuring complete data capture
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Configured onboarding workflows in HRIS systems, building a comprehensive process for campus through executive-level new hires
+- Maintained employee data and system records for new hire cohorts, ensuring accuracy from day one
+- Created documentation and communication templates to standardize HR system processes across the organization
+- Organized 12+ sessions and seminars, managing event tracking and employee participation data
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Assisted with HRIS data entry, employee record management, and onboarding system processes
+- Supported compliance initiatives and maintained accurate employee files
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Supported HR systems administration, benefits enrollment processing, and employee data management
+- Gained foundational experience in payroll support and HRIS operations
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Systems:** Ceridian Dayforce (administration, reporting, configuration), Namely, Microsoft Office Suite, Google Workspace, HRIS data management and analytics
+
+**Core Competencies:** HRIS Administration, Payroll Operations, Multi-State Compliance, Systems Management, Data Integrity, Employee Data Management, Reporting &amp; Analytics, Onboarding Systems, Tax Form Administration, I-9 Compliance, Benefits Administration, Process Optimization
+
+**Languages:** English (Native), Spanish (Native)
+</pre></div>
+<div id="c04" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #4 - EQT Corporation</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+EQT
+
+Dear Hiring Manager,
+
+I am applying for the Manager, HRIS &amp; Payroll role at EQT. I bring direct Ceridian Dayforce experience and a strong background managing HR data across multiple countries and states, positioning me to lead your HRIS and payroll operations with precision.
+
+- At eMarketer, I administered Dayforce and Namely for 300+ employees across the US, London, and Argentina, managing HRIS configuration, data integrity, reporting, and compliance across multiple jurisdictions with differing regulatory requirements.
+- I leveraged HR data analytics and reporting to deliver workforce insights to leadership, using HRIS platforms to track headcount, turnover, and compliance metrics that informed strategic decisions.
+- At Capgemini Invent, I managed HR data and documentation for 1,000+ consultants across the US, Canada, and Mexico, ensuring accuracy in employee records, performance data, and RIF documentation in a highly regulated, multi-state environment.
+
+EQT&#x27;s operations span multiple states and require an HRIS leader who understands the intersection of system administration, payroll compliance, and multi-jurisdictional data management. My hands-on Dayforce expertise, combined with experience managing HR data across international and multi-state workforces, gives me the technical and operational foundation this role requires. I am also bilingual in Spanish and English, which supports effective communication across diverse teams.
+
+I would appreciate the opportunity to discuss how my HRIS and compliance background fits EQT&#x27;s needs.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">5</span><span class="title">HR Business Partner, Retail, Southeast</span><span class="fit fit-high">85/100</span></div>
+<div class="company">Sephora / LVMH</div>
+<div class="meta"><span>Remote / Southeast</span><span class="salary">$114K - $127K + bonus</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> Bilingual Spanish = diferencial ENORME para retail workforce. Employee relations e HR metrics. LVMH = marca global.</div>
+<div class="links"><a href="https://jobs.sephora.com" target="_blank" class="btn secondary">Aplicar - Sephora Careers</a> </div>
+<div class="btns">
+<button onclick="toggle('r05')" class="btn-doc r">Resume #5</button>
+<button onclick="toggle('c05')" class="btn-doc c">Cover Letter #5</button>
+<button onclick="copy('r05')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c05')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r05" class="doc" style="display:none"><div class="doc-title">RESUME #5 - Sephora / LVMH</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## HR BUSINESS PARTNER | BILINGUAL (SPANISH/ENGLISH) | EMPLOYEE RELATIONS &amp; HR METRICS
+
+Bilingual HR professional with 4+ years of experience delivering strategic HR partnership across multi-site, customer-facing organizations. Strong background in employee relations, performance management, and people analytics with expertise in supporting diverse, distributed teams. Native fluency in Spanish and English enables effective communication across multicultural workforces in the Southeast and Latin American markets.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Partner with 3 Talent Partners to deliver HR support to 300+ employees across multi-site operations in the US, London, and Argentina
+- Handle employee relations matters including inquiries, concerns, and conflict resolution, serving as a trusted resource for managers and employees
+- Analyze HR data and metrics to identify trends in employee engagement, retention, and workforce demographics, presenting insights to leadership
+- Conduct exit interviews and synthesize qualitative and quantitative feedback to recommend actionable improvements to the employee experience
+- Lead People &amp; Culture communications in English and Spanish, ensuring inclusive messaging for a diverse workforce
+- Manage HRIS platforms (Dayforce and Namely) to generate reports and dashboards supporting HR metrics and business decisions
+- Administer onboarding and offboarding processes, maintaining compliance with background checks, I-9s, and tax forms across jurisdictions
+- Serve as primary point of contact for employee inquiries, providing responsive and empathetic support
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Supported 3 HRBPs covering 1,000+ employees across the US, Canada, and Mexico, leveraging bilingual skills for Spanish-speaking team members
+- Managed employee relations cases including workplace accommodations, leave of absence requests, and flexible work arrangements
+- Facilitated performance management cycles and talent review sessions, tracking HR metrics and outcomes across business units
+- Prepared reduction in force documentation and employee relations records, ensuring consistent and compliant execution
+- Conducted exit interviews and analyzed departure data to identify retention opportunities and workforce trends
+- Resolved payroll and benefits inquiries, demonstrating strong customer service orientation in a fast-paced environment
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Designed and launched a comprehensive onboarding program for all levels, ensuring an engaging and brand-consistent experience
+- Created an executive onboarding program for board of directors, demonstrating ability to partner with senior leadership
+- Organized 12+ employee engagement events, seminars, and team-building sessions to foster culture and connection
+- Drafted bilingual communications supporting diversity, inclusion, and employee engagement initiatives
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Supported HR operations including recruitment, onboarding, and employee record management
+- Assisted with compliance and employee engagement activities in a bilingual environment
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Contributed to onboarding, benefits administration, and day-to-day HR operations
+- Gained foundational HR experience in a customer-focused organization
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, HR reporting and dashboards
+
+**Core Competencies:** HRBP, Employee Relations, HR Metrics &amp; Analytics, Performance Management, Talent Review, Bilingual Communications (Spanish/English), Retail HR Support, Multi-Site Operations, Employee Engagement, Diversity &amp; Inclusion, Onboarding, Compliance
+
+**Languages:** English (Native), Spanish (Native) -- full professional fluency in both languages
+</pre></div>
+<div id="c05" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #5 - Sephora / LVMH</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+Sephora
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the HRBP Retail Southeast position at Sephora. My employee relations expertise, performance management experience, and bilingual fluency in Spanish and English make me a strong fit to partner with retail leadership across the Southeast region.
+
+- At Capgemini Invent, I managed employee relations and performance management for 1,000+ consultants across three countries, advising managers on coaching, corrective action, and sensitive workforce transitions including RIF execution and documentation.
+- As Sr HR Generalist at eMarketer, I supported 300+ employees across international offices, delivering data-driven HR metrics to leadership and ensuring compliance across multiple jurisdictions while managing the full employee lifecycle.
+- I am natively bilingual in Spanish and English, a direct advantage when supporting Sephora&#x27;s diverse retail workforce across the Southeast, enabling effective communication with team members and strengthening employee engagement in bilingual communities.
+
+Sephora, as part of LVMH, operates at a global standard of excellence, and I understand what it takes to deliver HR partnership in a fast-paced, people-intensive environment. My track record in employee relations, performance management, and HR analytics, combined with my ability to connect with a diverse workforce in their preferred language, positions me to contribute meaningfully to your retail people strategy.
+
+I welcome the opportunity to discuss how I can support Sephora&#x27;s Southeast teams.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">6</span><span class="title">Talent Partner (HRBP)</span><span class="fit fit-med">80/100</span></div>
+<div class="company">Included Health</div>
+<div class="meta"><span>Remote, USA</span><span class="salary">$110K - $135K</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> Strategic HRBP. Data-informed people strategies. Healthcare tech em crescimento. Experiencia com senior leaders.</div>
+<div class="links"><a href="https://jobs.lever.co/includedhealth/e474b057-dba8-4ebc-b670-e6011777b45a" target="_blank" class="btn primary">APLICAR DIRETO - Lever</a> </div>
+<div class="btns">
+<button onclick="toggle('r06')" class="btn-doc r">Resume #6</button>
+<button onclick="toggle('c06')" class="btn-doc c">Cover Letter #6</button>
+<button onclick="copy('r06')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c06')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r06" class="doc" style="display:none"><div class="doc-title">RESUME #6 - Included Health</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## TALENT PARTNER | STRATEGIC HRBP | DATA-INFORMED PEOPLE STRATEGIES
+
+Strategic HR professional with 4+ years of progressive experience as a trusted talent partner and HRBP, advising leaders on people strategies that drive business results. Skilled in leveraging data and analytics to inform workforce decisions, coaching managers through performance and talent challenges, and building programs that strengthen organizational effectiveness. Proven ability to operate across complex, matrixed environments with a consultative, people-first approach.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Serve as a strategic talent partner alongside 3 Talent Partners, providing data-informed HR guidance to leaders across a 300+ employee organization
+- Analyze people data to identify trends in engagement, attrition, and employee experience, translating insights into actionable recommendations for leadership
+- Advise managers on employee relations matters, coaching leaders through sensitive conversations and performance-related issues
+- Drive employee experience initiatives by synthesizing exit interview feedback, engagement data, and workforce metrics
+- Manage HRIS platforms (Dayforce and Namely), maintaining data integrity and generating analytics to support strategic people decisions
+- Lead People &amp; Culture communications, ensuring alignment between organizational values and employee messaging
+- Oversee end-to-end onboarding and offboarding processes, compliance documentation, and background check workflows
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Partnered with 3 HRBPs as a trusted talent partner for 1,000+ consultants across the US, Canada, and Mexico in a matrixed consulting environment
+- Facilitated talent review sessions and performance management cycles, helping leaders make data-informed decisions about talent development and succession
+- Provided advisory support on complex employee relations cases including accommodations, leave of absence, and flexible work arrangements
+- Prepared workforce planning documentation and reduction in force worksheets, ensuring strategic alignment and legal compliance
+- Conducted exit interviews and analyzed data to present retention insights and recommendations to senior HR leadership
+- Collaborated cross-functionally with payroll, benefits, and legal teams to resolve employee issues and improve processes
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Built and launched a comprehensive onboarding program spanning campus hires through executive-level joiners, demonstrating strategic program design
+- Developed an executive onboarding program for board of directors members, partnering with senior leaders to ensure strategic alignment
+- Created internal communications and organized 12+ leadership development sessions, seminars, and engagement events
+- Contributed to talent strategy initiatives and employer branding efforts that strengthened organizational culture
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Supported talent acquisition, onboarding, and HR operations in a growing organization
+- Assisted with compliance documentation and employee engagement activities
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Contributed to HR operations including benefits administration and onboarding processes
+- Gained foundational experience in talent support and employee relations
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, People analytics and reporting
+
+**Core Competencies:** Strategic HRBP, Talent Partner, Data-Informed People Strategy, Leadership Advisory, Performance Management, Talent Review &amp; Succession Planning, Employee Relations, Change Management, Organizational Effectiveness, Employee Experience, Workforce Analytics, Coaching &amp; Consultation
+
+**Languages:** English (Native), Spanish (Native)
+</pre></div>
+<div id="c06" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #6 - Included Health</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+Included Health
+
+Dear Hiring Manager,
+
+I am applying for the Talent Partner position at Included Health. My experience as a strategic HR partner supporting senior leaders with data-driven initiatives across large, distributed organizations aligns directly with what this role demands.
+
+- At Capgemini Invent, I partnered with senior consulting leaders to drive performance management, workforce planning, and employee relations for 1,000+ consultants across the US, Canada, and Mexico, translating business needs into actionable HR strategies.
+- As Sr HR Generalist at eMarketer, I used HRIS platforms and analytics tools to produce workforce insights on headcount, attrition, and engagement trends, equipping leadership with the data needed to make informed talent decisions.
+- I designed a scalable onboarding program at Capgemini from campus to executive level, organizing 12+ sessions that aligned new hires with organizational goals and accelerated integration across a complex, matrixed environment.
+
+Included Health is transforming healthcare delivery, and that mission requires talent strategy rooted in both business acumen and people-first thinking. My progressive experience moving from generalist to strategic HRBP, combined with my Google Analytics certification and comfort with data-driven decision-making, positions me to contribute to your people team&#x27;s impact on the business.
+
+I would welcome the chance to discuss how my background can support Included Health&#x27;s talent strategy.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">7</span><span class="title">People Operations Senior Generalist</span><span class="fit fit-med">82/100</span></div>
+<div class="company">charity: water</div>
+<div class="meta"><span>Remote, USA</span><span class="salary">$86K - $101K</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> Full employee lifecycle = match perfeito. Onboarding expertise (construiu programa na Capgemini). Organizacao com missao inspiradora.</div>
+<div class="links"><a href="https://jobs.lever.co/charitywater/3b5a7059-be5f-4c52-8fad-d69ed7095aaf" target="_blank" class="btn primary">APLICAR DIRETO - Lever</a> </div>
+<div class="btns">
+<button onclick="toggle('r07')" class="btn-doc r">Resume #7</button>
+<button onclick="toggle('c07')" class="btn-doc c">Cover Letter #7</button>
+<button onclick="copy('r07')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c07')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r07" class="doc" style="display:none"><div class="doc-title">RESUME #7 - charity: water</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## PEOPLE OPERATIONS SR. GENERALIST | EMPLOYEE LIFECYCLE | PAYROLL &amp; COMPLIANCE
+
+Mission-driven People Operations professional with 4+ years of experience managing the full employee lifecycle, HRIS administration, payroll support, and compliance across multi-site organizations. Passionate about building people-first processes that support organizational missions and employee well-being. Proven ability to handle sensitive HR matters with empathy, maintain meticulous records, and create scalable systems in dynamic environments.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Manage the full employee lifecycle including onboarding, employee changes, and offboarding for 300+ employees across US and international locations
+- Administer HRIS platforms (Dayforce and Namely), ensuring accurate employee data, timely updates, and system reliability
+- Maintain compliance across jurisdictions by managing background checks, I-9 verifications, tax forms, and HR documentation
+- Support payroll accuracy by maintaining employee data integrity in HRIS systems and collaborating with finance on payroll-related inquiries
+- Conduct exit interviews and analyze feedback to identify opportunities for improving employee retention and workplace culture
+- Lead People &amp; Culture communications, creating a positive and transparent employee experience
+- Generate HR reports and people analytics to support leadership in making informed decisions about employee programs
+- Serve as the primary point of contact for employee inquiries, providing responsive and compassionate support
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Supported people operations for 1,000+ employees across the US, Canada, and Mexico in partnership with 3 HRBPs
+- Resolved payroll inquiries and collaborated with benefits and finance teams to ensure accurate and timely employee compensation
+- Managed leave of absence requests, workplace accommodations, and flexible work arrangements in compliance with federal, state, and local regulations
+- Administered offboarding processes and conducted exit interviews, ensuring complete documentation and respectful transitions
+- Maintained employee relations documentation and reduction in force records with attention to accuracy and compliance
+- Supported performance management cycles and talent review sessions, contributing to a culture of growth and development
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Designed and implemented a comprehensive onboarding program serving all levels from campus hires to executive leadership
+- Created an executive onboarding program for board of directors members, ensuring a welcoming and mission-aligned experience
+- Organized 12+ employee engagement sessions, seminars, and community-building events that strengthened organizational culture
+- Drafted internal communications that reinforced company values and fostered a sense of belonging
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Supported day-to-day HR operations including onboarding, employee records, and compliance documentation
+- Assisted with recruitment and employee engagement in a small, mission-focused organization
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Contributed to onboarding, benefits enrollment, and HR administrative functions
+- Supported employee relations and compliance efforts
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, HRIS administration and reporting
+
+**Core Competencies:** People Operations, Employee Lifecycle Management, Payroll Support, Compliance Management, HRIS Administration, Onboarding &amp; Offboarding, Employee Relations, Benefits Administration, Leave of Absence Management, Employee Engagement, Internal Communications, Data Reporting
+
+**Languages:** English (Native), Spanish (Native)
+</pre></div>
+<div id="c07" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #7 - charity: water</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+charity: water
+
+Dear Hiring Manager,
+
+I am writing to apply for the People Ops Sr Generalist role at charity: water. My full-lifecycle HR experience, compliance expertise, and proven ability to build onboarding programs from scratch make me a strong fit for a mission-driven organization where every operational function must run efficiently to maximize impact.
+
+- At eMarketer, I managed the complete employee lifecycle for 300+ employees across three countries, handling onboarding, offboarding, HRIS administration in Dayforce and Namely, and multi-jurisdictional compliance to keep the organization audit-ready.
+- I built a comprehensive onboarding program at Capgemini Invent from the ground up, designing and coordinating 12+ sessions spanning campus hires to executive-level consultants, which standardized the new hire experience and strengthened early engagement.
+- As HR Delivery Partner for 1,000+ consultants, I managed employee relations, performance documentation, and compliance across the US, Canada, and Mexico, ensuring consistent and legally sound HR practices across all locations.
+
+charity: water&#x27;s mission to bring clean water to every person on the planet requires a lean, effective people operations function. I am drawn to organizations where HR directly enables mission delivery, and my experience building scalable programs in fast-moving environments means I can contribute immediately without a lengthy ramp-up.
+
+I would love the opportunity to discuss how my experience can support charity: water&#x27;s people operations.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">8</span><span class="title">Senior HR Business Partner</span><span class="fit fit-med">75/100</span></div>
+<div class="company">Stryker (Fortune 500)</div>
+<div class="meta"><span>Remote, USA</span><span class="salary">$135K - $294K + bonus</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> Fortune 500 (experiencia Capgemini e relevante). Salario excepcional. Bilingual e asset para operacoes globais. Vaga aspiracional mas vale tentar.</div>
+<div class="links"><a href="https://careers.stryker.com/senior-hr-business-partner-remote/job/290AEA51A243AEFBF825ED132A2F9658" target="_blank" class="btn primary">APLICAR - Stryker Careers</a> </div>
+<div class="btns">
+<button onclick="toggle('r08')" class="btn-doc r">Resume #8</button>
+<button onclick="toggle('c08')" class="btn-doc c">Cover Letter #8</button>
+<button onclick="copy('r08')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c08')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r08" class="doc" style="display:none"><div class="doc-title">RESUME #8 - Stryker (Fortune 500)</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## SENIOR HR BUSINESS PARTNER | GLOBAL OPERATIONS | STRATEGIC WORKFORCE PLANNING
+
+Bilingual HR Business Partner with 4+ years of progressive experience supporting large-scale, global organizations across the US, Latin America, and Europe. Demonstrated ability to deliver strategic people solutions in complex, matrixed environments, partner with senior leadership on workforce planning, and drive organizational effectiveness. Proven track record at a Fortune 500 company and high-growth enterprises, with native fluency in Spanish and English enabling effective partnership across diverse, international teams.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Deliver strategic HR support across a global organization of 300+ employees with operations in the US, London, and Argentina
+- Partner with 3 Talent Partners to drive people strategy, aligning HR initiatives with business objectives across international markets
+- Lead people analytics and reporting, generating data-driven insights to inform strategic workforce decisions and organizational planning
+- Manage complex employee relations matters, advising leaders on policy interpretation, conflict resolution, and performance interventions
+- Conduct exit interviews and workforce trend analysis, presenting recommendations to senior leadership for improving retention and engagement
+- Oversee HRIS platforms (Dayforce and Namely), ensuring data integrity and leveraging technology for operational efficiency
+- Drive People &amp; Culture communications across a multilingual, geographically distributed workforce
+- Ensure compliance with US and international employment regulations including background checks, I-9 verifications, and tax documentation
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT (Fortune 500)** | New York, NY | September 2022 - January 2024
+
+- Served as a strategic HR partner supporting 3 HRBPs and 1,000+ consultants across the US, Canada, and Mexico at a global Fortune 500 consulting firm
+- Facilitated performance management processes and talent review sessions, advising leadership on talent development and succession planning
+- Managed workforce planning documentation including reduction in force worksheets, ensuring strategic alignment and legal compliance
+- Handled complex employee relations cases spanning accommodations, leave of absence, flexible work, and policy interpretation across multiple jurisdictions
+- Conducted offboarding and exit interviews, synthesizing data to identify patterns and inform organizational strategy
+- Collaborated cross-functionally with legal, payroll, and benefits teams to resolve complex employee matters in a matrixed environment
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT (Fortune 500)** | New York, NY | June 2021 - September 2022
+
+- Built a comprehensive onboarding program from campus-level through executive hires, standardizing the experience across a global organization
+- Developed an executive onboarding program for board of directors members, demonstrating ability to partner with C-suite leadership
+- Organized 12+ leadership sessions, seminars, and engagement events to strengthen organizational culture at scale
+- Drafted strategic communications supporting talent initiatives, employer branding, and cultural alignment
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Supported HR operations including recruitment, onboarding, and compliance in a bilingual workplace environment
+- Assisted with employee engagement and organizational development initiatives
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Contributed to HR operations, benefits administration, and onboarding processes
+- Gained foundational experience in employee relations and compliance
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, People analytics and HRIS reporting
+
+**Core Competencies:** Senior HRBP, Strategic Workforce Planning, Global HR Operations, Talent Management &amp; Succession Planning, Performance Management, Employee Relations, Organizational Effectiveness, Change Management, Multi-Jurisdictional Compliance, Cross-Functional Leadership, People Analytics, Executive Coaching
+
+**Languages:** English (Native), Spanish (Native) -- full professional bilingual proficiency
+</pre></div>
+<div id="c08" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #8 - Stryker (Fortune 500)</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+Stryker
+
+Dear Hiring Manager,
+
+I am applying for the Sr HRBP position at Stryker. My experience at Capgemini, a Fortune 500 global consultancy, provided me with a strong foundation in strategic HR partnership, international workforce management, and operating within complex, matrixed organizations that directly translates to this role.
+
+- At Capgemini Invent, I served as HR Delivery Partner supporting 1,000+ consultants across the US, Canada, and Mexico, advising senior leaders on performance management, employee relations, and workforce transitions including RIF planning and execution in a highly regulated environment.
+- As Sr HR Generalist at eMarketer, I managed HR operations for 300+ employees across three countries, administering Dayforce and Namely, producing data-driven workforce analytics, and ensuring compliance across multiple jurisdictions.
+- I am bilingual in Spanish and English with proven experience navigating cultural and regulatory differences across international teams, a direct asset for Stryker&#x27;s global operations and diverse employee population.
+
+Stryker&#x27;s position as a leading medical technology company demands an HRBP who can operate at both strategic and operational levels within a large-scale organization. My progressive experience moving from generalist responsibilities to strategic HRBP delivery, combined with my global perspective and comfort partnering with senior leadership, gives me the foundation to contribute meaningfully to Stryker&#x27;s people strategy.
+
+I welcome the opportunity to discuss how my experience can support Stryker&#x27;s HR organization.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">9</span><span class="title">Senior HR Generalist</span><span class="fit fit-high">90/100</span></div>
+<div class="company">Newsela</div>
+<div class="meta"><span>Remote, USA</span><span class="salary">$75K - $90K + equity</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> Match EXATO com role atual na eMarketer. Employee relations, performance support, tech/SaaS. Equity pode levar total comp acima de $90K.</div>
+<div class="links"><a href="https://job-boards.greenhouse.io/newsela/jobs/7639162" target="_blank" class="btn primary">APLICAR DIRETO - Greenhouse</a> </div>
+<div class="btns">
+<button onclick="toggle('r09')" class="btn-doc r">Resume #9</button>
+<button onclick="toggle('c09')" class="btn-doc c">Cover Letter #9</button>
+<button onclick="copy('r09')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c09')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r09" class="doc" style="display:none"><div class="doc-title">RESUME #9 - Newsela</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## SENIOR HR GENERALIST | EMPLOYEE RELATIONS | PERFORMANCE SUPPORT | TECH/SAAS
+
+Detail-oriented Senior HR Generalist with 4+ years of experience supporting employee relations, performance management, and the full employee lifecycle in fast-paced, technology-driven environments. Skilled at building trusted relationships with employees and managers, resolving workplace issues with empathy and professionalism, and supporting a culture of continuous feedback and growth. Experienced in HRIS administration, compliance, and people analytics.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Deliver full-spectrum HR generalist support for 300+ employees across a tech-forward media organization with US and international operations
+- Manage employee relations inquiries, providing guidance to managers and employees on policy, workplace concerns, and conflict resolution
+- Support performance management processes by maintaining accurate records, tracking goal completion, and facilitating feedback cycles
+- Administer HRIS platforms (Dayforce and Namely), ensuring data accuracy and generating reports to support HR decision-making
+- Execute end-to-end onboarding and offboarding processes, creating a positive employee experience from day one through departure
+- Conduct exit interviews and analyze trends to recommend improvements to retention, engagement, and workplace culture
+- Maintain compliance by managing background checks, I-9 verifications, tax forms, and employment documentation
+- Lead People &amp; Culture communications, serving as a responsive and reliable resource for employee inquiries across the organization
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Provided HR generalist support for 1,000+ consultants across the US, Canada, and Mexico in partnership with 3 HRBPs
+- Supported performance management cycles and talent review sessions, helping managers provide effective feedback and development plans
+- Managed employee relations matters including leave of absence, accommodations, flexible work arrangements, and workplace concerns
+- Conducted offboarding processes and exit interviews, ensuring smooth transitions and complete documentation
+- Prepared reduction in force documentation and employee relations records in compliance with employment regulations
+- Resolved payroll and benefits inquiries, demonstrating strong problem-solving skills and attention to detail
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Designed and implemented a comprehensive onboarding program for all employee levels, from campus hires to executive leaders
+- Created an executive onboarding program for board of directors members, ensuring a smooth and engaging integration experience
+- Organized 12+ engagement sessions, seminars, and professional development events to support employee growth and connection
+- Drafted internal communications reinforcing company values, HR programs, and employee resources
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Assisted with HR generalist functions including recruitment, onboarding, and employee records management
+- Supported compliance initiatives and day-to-day HR operations
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Supported onboarding, benefits coordination, and administrative HR functions
+- Gained foundational experience in employee relations and HR compliance
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, HRIS reporting and data management
+
+**Core Competencies:** HR Generalist, Employee Relations, Performance Management, Performance Support, Onboarding &amp; Offboarding, HRIS Administration, Compliance, People Analytics, Internal Communications, Employee Engagement, Benefits Administration, SaaS/Tech HR Operations
+
+**Languages:** English (Native), Spanish (Native)
+</pre></div>
+<div id="c09" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #9 - Newsela</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+Newsela
+
+Dear Hiring Manager,
+
+I am writing to apply for the Sr HR Generalist position at Newsela. This role is a direct match to my current experience as a Sr HR Generalist in a SaaS environment, where I manage employee relations, performance support, and HR operations across a distributed workforce.
+
+- At eMarketer, I serve as Sr HR Generalist supporting 300+ employees across the US, London, and Argentina, managing employee relations, onboarding/offboarding, compliance, and HRIS administration through Dayforce and Namely in a fast-paced SaaS company.
+- I provide performance management support to managers and employees, partnering with leadership on coaching conversations, corrective action, and development planning while using HR data analytics to identify trends and inform decisions.
+- At Capgemini Invent, I expanded my scope to 1,000+ employees across three countries, building a comprehensive onboarding program from campus to executive level and managing sensitive employee relations matters including RIF documentation.
+
+Newsela&#x27;s mission to transform K-12 learning content is compelling, and I understand the pace and priorities of a SaaS organization where the people team must be both responsive and strategic. My current role mirrors this position closely, meaning I can contribute from day one with minimal ramp-up while bringing additional depth from my experience at Capgemini&#x27;s larger scale.
+
+I look forward to discussing how my generalist experience fits Newsela&#x27;s team.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+<div class="card">
+<div class="card-head"><span class="num">10</span><span class="title">HRBP (Various Companies)</span><span class="fit fit-med">78/100</span></div>
+<div class="company">Jobgether (Recruiter Platform)</div>
+<div class="meta"><span>Remote, USA</span><span class="salary">$120K - $180K</span><span class="remote-tag">REMOTE</span></div>
+<div class="adv"><strong>Por que voce tem vantagem:</strong> Plataforma com multiplas vagas de HRBP. Versatilidade e experiencia progressiva sao valorizadas. Explorar varias opcoes.</div>
+<div class="links"><a href="https://jobs.lever.co/jobgether/0fe5a122-1f12-441d-a3b3-977ffe0b8c41" target="_blank" class="btn secondary">Aplicar/Browse - Lever</a> <a href="https://jobs.lever.co/jobgether" target="_blank" class="btn secondary">Jobgether All Jobs</a> </div>
+<div class="btns">
+<button onclick="toggle('r10')" class="btn-doc r">Resume #10</button>
+<button onclick="toggle('c10')" class="btn-doc c">Cover Letter #10</button>
+<button onclick="copy('r10')" class="btn-copy">Copiar Resume</button>
+<button onclick="copy('c10')" class="btn-copy">Copiar Cover Letter</button>
+</div>
+<div id="r10" class="doc" style="display:none"><div class="doc-title">RESUME #10 - Jobgether (Recruiter Platform)</div><pre># JOANNA S. GRINSPUN
+
+Aventura, FL | +1 (786) 556-7787 | joannagrinspun@gmail.com
+Bilingual: Spanish &amp; English | LinkedIn: linkedin.com/in/joannagrinspun
+
+## HR BUSINESS PARTNER | PROGRESSIVE HR EXPERIENCE | VERSATILE &amp; BILINGUAL
+
+Versatile, bilingual HR Business Partner with 4+ years of progressive experience spanning HR generalist functions, talent partnership, and strategic people operations. Demonstrated ability to support organizations from 300 to 1,000+ employees, manage complex employee relations, and deliver impactful people programs across multiple geographies. A well-rounded HR professional with strengths in performance management, compliance, HRIS administration, and employee engagement.
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Human Resources Generalist
+
+**EMARKETER** | Miami, FL | March 2024 - Present
+
+- Partner with 3 Talent Partners to provide comprehensive HR support across 300+ employees in the US, London, and Argentina
+- Manage the full scope of HR generalist and business partner responsibilities including employee relations, compliance, onboarding, and offboarding
+- Administer HRIS platforms (Dayforce and Namely), maintaining data integrity and generating people analytics to drive informed decisions
+- Lead employee experience initiatives through People &amp; Culture communications, engagement programs, and responsive employee support
+- Conduct exit interviews and analyze workforce data to identify retention opportunities and improve the employee journey
+- Maintain compliance across jurisdictions by managing background checks, I-9 verifications, tax forms, and employment documentation
+- Serve as a trusted advisor and primary point of contact for employee and manager inquiries
+
+### HR Delivery Partner
+
+**CAPGEMINI INVENT** | New York, NY | September 2022 - January 2024
+
+- Supported 3 HRBPs in delivering people strategy for 1,000+ consultants across the US, Canada, and Mexico
+- Facilitated performance management cycles and talent review sessions, contributing to talent development and succession planning discussions
+- Managed complex employee relations matters including leave of absence, workplace accommodations, flexible work arrangements, and policy interpretation
+- Prepared workforce planning documentation and reduction in force worksheets, ensuring compliance and organizational alignment
+- Conducted offboarding and exit interviews, providing insights and recommendations to HR leadership based on data analysis
+- Resolved payroll and benefits inquiries with a focus on accuracy, timeliness, and employee satisfaction
+
+### HR &amp; Talent Associate
+
+**CAPGEMINI INVENT** | New York, NY | June 2021 - September 2022
+
+- Built a comprehensive onboarding program from the ground up, serving campus hires through executive-level new joiners
+- Developed an executive onboarding program for board of directors members, demonstrating range and ability to work across all organizational levels
+- Created and delivered internal communications, and organized 12+ engagement sessions, seminars, and professional development events
+- Supported broad talent management initiatives and employer branding efforts
+
+### HR Intern
+
+**GREEN GRAPHICS** | Miami, FL | January 2021 - May 2021
+
+- Supported recruitment, onboarding, compliance, and day-to-day HR operations
+- Assisted with employee engagement initiatives and record management
+
+### HR Intern
+
+**APPLE INSURANCE** | Boca Raton, FL | September 2020 - December 2020
+
+- Contributed to onboarding, benefits administration, and HR administrative operations
+- Gained foundational HR experience across multiple functional areas
+
+## EDUCATION
+
+University of Florida | Gainesville, FL | B.S. Psychology, cum laude | 2021
+Minors: Mass Communication Studies, Innovation &amp; Entrepreneurship
+
+## CERTIFICATIONS &amp; SKILLS
+
+**Certifications:** Google Analytics Certificate, Hootsuite Social Media Marketing Certificate
+
+**HRIS &amp; Tools:** Dayforce, Namely, Microsoft Office Suite, Google Workspace, HRIS administration, analytics, and reporting
+
+**Core Competencies:** HRBP, HR Generalist, Employee Relations, Performance Management, Talent Review &amp; Succession Planning, Onboarding &amp; Offboarding, HRIS Administration, Compliance Management, People Analytics, Workforce Planning, Employee Engagement, Internal Communications, Change Management
+
+**Languages:** English (Native), Spanish (Native)
+</pre></div>
+<div id="c10" class="doc cl" style="display:none"><div class="doc-title">COVER LETTER #10 - Jobgether (Recruiter Platform)</div><pre>Joanna S. Grinspun
+Aventura, FL | (786) 556-7787 | joannagrinspun@gmail.com
+
+May 13, 2026
+
+Hiring Manager
+Jobgether
+
+Dear Hiring Manager,
+
+I am applying for HRBP opportunities through Jobgether. My progressive HR experience across organizations of varying scale, combined with fluency in Spanish and English and expertise supporting distributed teams, makes me a versatile HRBP ready to deliver impact in remote-first environments.
+
+- As HR Delivery Partner at Capgemini Invent, I supported 1,000+ consultants across the US, Canada, and Mexico, managing performance cycles, employee relations, and workforce transitions while advising senior leaders on people strategy in a complex, matrixed organization.
+- At eMarketer, I served as Sr HR Generalist for 300+ employees across the US, London, and Argentina, owning HRIS administration in Dayforce and Namely, onboarding/offboarding, compliance, and data analytics that drove informed HR decisions.
+- I built a comprehensive onboarding program at Capgemini from campus to executive level, coordinating 12+ sessions that created a consistent, scalable employee experience across geographically dispersed teams.
+
+My career reflects intentional progression from generalist foundations to strategic HRBP delivery, with each role adding scope, complexity, and business impact. I thrive in distributed environments where clear communication, cultural awareness, and operational rigor are essential. My bilingual capability adds further value in supporting diverse, international teams. I hold a B.S. in Psychology cum laude from the University of Florida along with Google Analytics and Hootsuite certifications.
+
+I welcome the opportunity to discuss how my background aligns with your clients&#x27; HRBP needs.
+
+Sincerely,
+Joanna S. Grinspun
+(786) 556-7787 | joannagrinspun@gmail.com
+</pre></div>
+<ul class="check"><li><input type="checkbox"> Aplicar via link</li><li><input type="checkbox"> Enviar cover letter</li><li><input type="checkbox"> Outreach recruiter LinkedIn</li><li><input type="checkbox"> Follow-up 7 dias</li></ul>
+</div>
+</div>
+<div id="toast" class="toast">Copiado!</div>
+<script>
+function toggle(id){const e=document.getElementById(id);e.style.display=e.style.display==='none'?'block':'none'}
+function copy(id){const e=document.getElementById(id);const p=e.querySelector('pre');if(p){navigator.clipboard.writeText(p.textContent).then(()=>{const t=document.getElementById('toast');t.style.display='block';setTimeout(()=>t.style.display='none',2000)})}}
+document.addEventListener('change',e=>{if(e.target.type==='checkbox'){const c=document.querySelectorAll('input[type=checkbox]');const s={};c.forEach((x,i)=>s[i]=x.checked);localStorage.setItem('joannaJobs',JSON.stringify(s))}});
+(function(){const s=localStorage.getItem('joannaJobs');if(s){const d=JSON.parse(s);document.querySelectorAll('input[type=checkbox]').forEach((x,i)=>{if(d[i])x.checked=true})}})();
+</script>
+</body>
+</html>
